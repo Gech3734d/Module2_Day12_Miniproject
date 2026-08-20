@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7f5;
+    color: #17251d;
+}
+
+.app {
+    width: min(900px, 92%);
+    margin: 40px auto;
+}
+
+header {
+    margin-bottom: 24px;
+}
+
+h1 {
+    margin-bottom: 6px;
+    color: #087443;
+}
+
+.subtitle {
+    color: #647067;
+}
+
+.card {
+    background: white;
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 12px;
+    align-items: end;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+input,
+select,
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccd5cf;
+    font-size: 1rem;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #0a8f54;
+    border-color: transparent;
+}
+
+button {
+    border: none;
+    background: #087443;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #065c35;
+}
+
+.result {
+    margin-top: 20px;
+    padding: 18px;
+    background: #edf8f2;
+    border-radius: 10px;
+    min-height: 60px;
+}
+
+.message {
+    color: #647067;
+}
+
+.error {
+    color: #b42318;
+    background: #fff1f0;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 16px;
+}
+
+.success {
+    color: #087443;
+    font-weight: bold;
+}
+
+.watchlist {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.watchlist li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 0;
+    border-bottom: 1px solid #e8ece9;
+}
+
+.watchlist li:last-child {
+    border-bottom: none;
+}
+
+.remove-btn {
+    width: auto;
+    padding: 7px 12px;
+    background: #d92d20;
+    font-size: 0.85rem;
+}
+
+.remove-btn:hover {
+    background: #b42318;
+}
+
+.empty {
+    color: #647067;
+    padding: 10px 0;
+}
+
+.status {
+    margin-top: 12px;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 650px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}

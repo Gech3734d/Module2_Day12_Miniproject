@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Birr Watch</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main class="app">
+        <header>
+            <h1>Birr Watch</h1>
+            <p class="subtitle">
+                Convert Ethiopian Birr (ETB) to other currencies and keep track of your favorites.
+            </p>
+        </header>
+
+        <section class="card">
+            <h2>Currency Converter</h2>
+
+            <form id="converter-form">
+                <div class="form-row">
+                    <div>
+                        <label for="amount">Amount in ETB</label>
+                        <input id="amount" type="number" placeholder="Enter amount" step="any" />
+                    </div>
+
+                    <div>
+                        <label for="currency">Currency</label>
+                        <select id="currency"></select>
+                    </div>
+
+                    <div>
+                        <button type="submit">Convert</button>
+                    </div>
+                </div>
+            </form>
+
+            <div id="result" class="result">
+                <span class="message">Loading exchange rates...</span>
+            </div>
+
+            <div id="status" class="status"></div>
+        </section>
+
+        <section class="card">
+            <h2>Watchlist</h2>
+            <ul id="watchlist" class="watchlist"></ul>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
